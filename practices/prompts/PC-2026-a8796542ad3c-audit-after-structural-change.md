@@ -8,11 +8,11 @@ tags: "agent, audit, governance, multi-repo"
 applies_to: "structural, governance and cross-repository changes"
 does_not_apply_to: "isolated content edits without external dependencies"
 evidence_level: E1
-evidence: "NPR phase 4 found cross-repo drift; BP PR 4/5 removed stale route and added contract regression"
+evidence: "Аудит маршрутов new-project-rules и Best Practices PR 4/5; 04.12.2026 выборочно перепроверены маршруты, индексирование и удалённые ветки при настройке Graphify."
 owner: "Best Practices maintainers"
 created: 2026-07-07
-last_verified: 2026-07-07
-review_by: 2026-10-07
+last_verified: 2026-12-04
+review_by: 2027-03-04
 supersedes:
 superseded_by:
 conflicts_with:
@@ -29,3 +29,5 @@ candidate: candidates/PC-2026-a8796542ad3c-audit-after-structural-change.md
 ## Notes
 
 Trial до независимого повторного подтверждения за пределами NPR/BP программы.
+
+Результаты повторной проверки — [[docs/reviews/PRACTICE_FRESHNESS_REVIEW_2026-12-04]].

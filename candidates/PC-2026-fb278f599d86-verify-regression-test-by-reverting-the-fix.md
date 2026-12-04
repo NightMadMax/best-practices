@@ -6,7 +6,7 @@ added_by: "NightMadMax"
 stack: common
 target: practices/common/PC-2026-fb278f599d86-verify-regression-test-by-reverting-the-fix.md
 evidence_level: E1
-evidence: "Дефекты №69-71 в new-project-rules, commit a210e02: тест дефекта №69 проходил и на багованном коде, откат фикса это вскрыл"
+evidence: "new-project-rules a210e02: 04.12.2026 тест дефекта №69 дал wikilink.ambiguous на родительской версии и прошёл на версии с исправлением."
 created: 2026-07-16
 decided: 2026-07-16
 ---

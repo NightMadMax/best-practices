@@ -1,18 +1,18 @@
 ---
 id: PC-2026-199fce57a013
-status: trial
+status: accepted
 source: "Best Practices: docs/quality/DEFECTS.md, общий staging кандидатов"
 added_by: "Codex по подтверждённому дефекту BP"
 stack: common
 tags: "git, collaboration, pull-request, storage"
 applies_to: "append-only каталоги и независимо создаваемые записи"
 does_not_apply_to: "малые атомарные документы с единым владельцем"
-evidence_level: E1
-evidence: "BP defect: общая таблица кандидатов вызывала merge conflicts; исправлено переходом на file-per-object"
+evidence_level: E2
+evidence: "Дефект общего staging Best Practices; тест git merge-tree 04.12.2026 воспроизвёл конфликт общей таблицы и чистое слияние отдельных файлов."
 owner: "Best Practices maintainers"
 created: 2026-07-07
-last_verified: 2026-07-07
-review_by: 2026-10-07
+last_verified: 2026-12-04
+review_by: 2027-03-04
 supersedes:
 superseded_by:
 conflicts_with:
@@ -28,4 +28,6 @@ candidate: candidates/PC-2026-199fce57a013-one-file-per-concurrent-object.md
 
 ## Notes
 
-Trial до появления второго независимого проекта или воспроизводимого concurrency test.
+Подтверждена воспроизводимым слиянием двух независимых изменений.
+
+Результаты повторной проверки — [[docs/reviews/PRACTICE_FRESHNESS_REVIEW_2026-12-04]].

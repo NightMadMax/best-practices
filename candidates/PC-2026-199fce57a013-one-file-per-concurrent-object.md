@@ -5,8 +5,8 @@ source: "Best Practices: docs/quality/DEFECTS.md, общий staging канди�
 added_by: "Codex по подтверждённому дефекту BP"
 stack: common
 target: practices/common/PC-2026-199fce57a013-one-file-per-concurrent-object.md
-evidence_level: E1
-evidence: "BP defect: общая таблица кандидатов вызывала merge conflicts; исправлено переходом на file-per-object"
+evidence_level: E2
+evidence: "Дефект общего staging Best Practices; тест git merge-tree 04.12.2026 воспроизвёл конфликт общей таблицы и чистое слияние отдельных файлов."
 created: 2026-07-07
 decided: 2026-07-07
 ---
