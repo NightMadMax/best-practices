@@ -64,3 +64,21 @@
 
 Указатели для Claude Code — в `.claude/skills/<name>/SKILL.md`; канон — в
 `.agents/skills/<name>/SKILL.md`.
+
+## Направления работы
+
+- [[practices/README|Каталог практик]]
+- [[practices/1c/README|1С]]
+- [[practices/tools/README|Инструменты]]
+- [[docs/README|Документация]]
+
+## Graphify
+
+Из корня проекта запустите:
+
+```text
+graphify update .
+graphify path "INDEX.md::INDEX.md" "practices/README.md" --undirected
+```
+
+Граф и отчёт сохраняются локально в `graphify-out/`. Связывайте итоговые заметки через wikilinks. Правила обхода хранятся в `.graphifyignore`.
