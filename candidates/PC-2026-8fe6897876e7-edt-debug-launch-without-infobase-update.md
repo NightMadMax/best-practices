@@ -6,7 +6,7 @@ added_by: "NightMadMax"
 stack: 1c
 target: practices/1c/PC-2026-8fe6897876e7-edt-debug-launch-without-infobase-update.md
 evidence_level: E2
-evidence: "1C: docs/operations/EDT_MCP_RUN_WITHOUT_UPDATE_PATCH.md — unit-тесты закрепляют обе локали кнопки и отказ от изменяющей базу кнопки; приёмочная проверка выполнена дважды по одной схеме, оба цикла оставили состояние базы неизменным"
+evidence: "Патч MCP EDT 2.22.1 и журнал приёмки 28.10.2026 из 1C; 04.12.2026 версия работающего MCP и SHA-256 патча сверены с протоколом."
 created: 2026-07-30
 decided: 2026-07-30
 ---

@@ -6,7 +6,7 @@ added_by: "Codex с учётом подтверждённого пользова
 stack: prompts
 target: practices/prompts/PC-2026-a8796542ad3c-audit-after-structural-change.md
 evidence_level: E1
-evidence: "NPR phase 4 found cross-repo drift; BP PR 4/5 removed stale route and added contract regression"
+evidence: "Аудит маршрутов new-project-rules и Best Practices PR 4/5; 04.12.2026 выборочно перепроверены маршруты, индексирование и удалённые ветки при настройке Graphify."
 created: 2026-07-07
 decided: 2026-07-07
 ---

@@ -47,6 +47,7 @@ Staging-очередь кандидатов вынесена в корень р�
 
 | Путь | Назначение |
 |---|---|
+| [[docs/reviews/PRACTICE_FRESHNESS_REVIEW_2026-12-04]] | Повторная проверка четырёх практик |
 | [[docs/reviews/FULL_CODE_REVIEW_2026-07-06]] | Полный code review, harvest-анализ и оценка зрелости |
 | [[docs/reviews/P1_TRUST_HARDENING_REVIEW_2026-07-06]] | Review реализации P1 trust hardening |
 | [[docs/reviews/CROSS_SECTION_REPORT_REVIEW_2026-07-06]] | Review полноты cross-section consumer report |
